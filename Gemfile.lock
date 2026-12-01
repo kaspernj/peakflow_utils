@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/globalize/globalize.git
-  revision: 500f99de9344f95ad70a6add1febb45c875cc581
+  revision: b59361c852d603c4fcda6c4db37bb296715307f8
   specs:
     globalize (7.1.3)
       activemodel (>= 7.0, < 8.2)
@@ -109,12 +109,12 @@ GEM
     benchmark (0.5.0)
     best_practice_project (0.0.12)
       auto_autoloader (>= 0.0.5)
-    bigdecimal (4.1.2)
+    bigdecimal (4.1.3)
     builder (3.3.0)
     cgi (0.5.2)
     coderay (1.1.3)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     crass (1.0.8)
     date (3.5.1)
     diff-lcs (1.6.2)
@@ -191,7 +191,7 @@ GEM
       date
       stringio
     racc (1.8.1)
-    rack (3.2.6)
+    rack (3.2.9)
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
