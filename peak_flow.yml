@@ -82,10 +82,7 @@ builds:
         name: Linters
         script:
           - bundle exec rake best_practice_project:run
-environment:
-  REDIS_URL: redis://redis:6379/0
-services:
-  redis:
-    image: redis:5.0.7
-    expose:
-      - 6379
+databases:
+  cache:
+    engine: redis
+    version: 7

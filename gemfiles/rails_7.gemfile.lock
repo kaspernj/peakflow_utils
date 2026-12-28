@@ -197,6 +197,8 @@ GEM
     rainbow (3.1.1)
     rake (13.0.6)
     redis (4.6.0)
+    redis-namespace (1.11.0)
+      redis (>= 4)
     regexp_parser (2.11.3)
     request_store (1.5.1)
       rack (>= 1.4)
@@ -281,6 +283,7 @@ DEPENDENCIES
   pry-rails
   rails (= 7.0.2.2)
   redis
+  redis-namespace (~> 1.11)
   rspec-rails
   rubocop (= 1.82.1)
   rubocop-performance (= 1.26.1)
