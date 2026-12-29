@@ -1,4 +1,5 @@
 require "rails_helper"
+require "tmpdir"
 
 describe PeakFlowUtils::ErbInspector do
   let(:erb_inspector) do
@@ -11,8 +12,16 @@ describe PeakFlowUtils::ErbInspector do
   let(:file_paths) { files.map(&:file_path) }
 
   describe "#files" do
-    it "finds the correct number of files" do
-      expect(files.length).to eq 47
+    it "returns each supported file once and ignores unrelated files" do
+      Dir.mktmpdir do |dir|
+        Dir.mkdir(File.join(dir, "nested"))
+        %w[example.rb nested/view.html.erb nested/notes.txt].each do |name|
+          File.write(File.join(dir, name), "")
+        end
+
+        inspector = described_class.new(dirs: [dir])
+        expect(inspector.files.map(&:file_path)).to contain_exactly("example.rb", "nested/view.html.erb")
+      end
     end
 
     it "finds haml-files" do
