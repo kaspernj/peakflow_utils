@@ -1,4 +1,9 @@
 rvm: true
+before_install_signature_files:
+  - .ruby-version
+  - Gemfile.lock
+before_install:
+  - gem install bundler:2.3.8 --no-document
 builds:
   setup:
     name: Setup
